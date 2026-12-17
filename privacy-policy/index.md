@@ -21,6 +21,7 @@ or to any third party :
 - Profile information you enter (weight, age, activity level, preferences, units)
 - Reminders and their schedule (delivered as local notifications on your device)
 - Hydration Lab experiments and insights
+- Weekly feel-check journal (how you rated your energy, focus, sleep and similar areas, and your notes)
 - Home screen widget data (shared only between the app and its widget on your device)
 
 This data is removed when you uninstall the app. If you use your device's own backup
@@ -48,7 +49,8 @@ To understand which acquisition channels bring users to HydroZen and how the app
 used, we collect analytics events when you consent :
 - App install source and campaign attribution (UTM parameters from Google Play links, Android)
 - Automatic events : first open, session start, screen views, user engagement, in-app purchases
-- Custom events : app share initiated, in-app review flow requested/completed
+- Custom events : which features are used (for example app share, review prompt, dehydration
+  self-check or weekly check-in opened/completed, ad requests) — never the answers you give in them
 - Device model, OS version, app version, locale, and a technical Firebase install identifier
 
 No health data, precise location, or personal identifiers are ever included in these events.
@@ -162,8 +164,10 @@ On-device platforms used to read/write health data, with your permission.
 - Apple Health : https://www.apple.com/legal/privacy/data/en/health-app/
 
 ## 6. Data retention
-- **On-device data** (logs, profile, reminders, health data read by the app) : kept on your
-  device until you delete it in the app or uninstall the app
+- **On-device data** (water logs and goals, profile, reminders, feel-check journal, Hydration Lab
+  experiments, health data read by the app) : kept on your device until you delete it in the app
+  or uninstall the app — nothing is deleted automatically, so your full history stays available
+  in the app and in **Profile → Export Data**
 - **AdMob data** : managed by Google per their own retention policy
 - **Analytics data** : retained by Google Analytics for at most 14 months
 - **Crash reports** : retained for 90 days maximum
@@ -171,7 +175,7 @@ On-device platforms used to read/write health data, with your permission.
 
 ## 7. Your rights (GDPR)
 You have the right to :
-- **Access** your personal data
+- **Access** your personal data — you can export it yourself from **Profile → Export Data**
 - **Correct** inaccurate data
 - **Delete** your data
 - **Withdraw consent** at any time from **Profile → Manage Consent** (where GDPR applies)

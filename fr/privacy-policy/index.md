@@ -21,6 +21,7 @@ jamais envoyées ni à nous, ni à aucun tiers :
 - Informations de profil que vous saisissez (poids, âge, niveau d'activité, préférences, unités)
 - Rappels et leur planification (envoyés sous forme de notifications locales sur votre appareil)
 - Expériences et analyses du Labo d'Hydratation
+- Journal bien-être hebdomadaire (vos réponses sur l'énergie, la concentration, le sommeil et d'autres points, et vos notes)
 - Données du widget d'écran d'accueil (partagées uniquement entre l'application et son widget, sur votre appareil)
 
 Ces données sont supprimées lorsque vous désinstallez l'application. Si vous utilisez la
@@ -52,7 +53,9 @@ Pour comprendre quels canaux d'acquisition amènent des utilisateurs vers HydroZ
 l'application est utilisée, nous collectons des événements statistiques lorsque vous y consentez :
 - Source d'installation et attribution de campagne (paramètres UTM des liens Google Play, Android)
 - Événements automatiques : première ouverture, début de session, écrans consultés, engagement, achats intégrés
-- Événements personnalisés : partage de l'application, demande d'avis in-app demandée/terminée
+- Événements personnalisés : fonctionnalités utilisées (par exemple partage de l'application, demande
+  d'avis, auto-évaluation de la déshydratation ou bilan hebdomadaire ouverts/terminés, demandes de
+  publicités) — jamais les réponses que vous y donnez
 - Modèle de l'appareil, version du système, version de l'application, langue, et un identifiant technique d'installation Firebase
 
 Aucune donnée de santé, localisation précise ou identifiant personnel n'est jamais inclus dans ces
@@ -169,8 +172,11 @@ Plateformes locales de l'appareil utilisées pour lire/écrire des données de s
 - Apple Santé : https://www.apple.com/legal/privacy/data/fr/health-app/
 
 ## 6. Durée de conservation
-- **Données sur l'appareil** (historique, profil, rappels, données de santé lues par l'application) :
-  conservées sur votre appareil jusqu'à ce que vous les supprimiez dans l'application ou désinstalliez celle-ci
+- **Données sur l'appareil** (historique d'eau et objectifs, profil, rappels, journal bien-être,
+  expériences du Labo d'Hydratation, données de santé lues par l'application) : conservées sur votre
+  appareil jusqu'à ce que vous les supprimiez dans l'application ou désinstalliez celle-ci — rien
+  n'est supprimé automatiquement, votre historique complet reste disponible dans l'application et
+  via **Profil → Exporter les données**
 - **Données AdMob** : gérées par Google selon sa propre politique de conservation
 - **Données statistiques** : conservées par Google Analytics pendant 14 mois au maximum
 - **Rapports de plantage** : conservés 90 jours au maximum
@@ -178,7 +184,7 @@ Plateformes locales de l'appareil utilisées pour lire/écrire des données de s
 
 ## 7. Vos droits (RGPD)
 Vous disposez du droit :
-- **D'accès** à vos données personnelles
+- **D'accès** à vos données personnelles — vous pouvez les exporter vous-même depuis **Profil → Exporter les données**
 - **De rectification** des données inexactes
 - **D'effacement** de vos données
 - **De retrait du consentement** à tout moment depuis **Profil → Gérer le consentement** (lorsque le RGPD s'applique)
